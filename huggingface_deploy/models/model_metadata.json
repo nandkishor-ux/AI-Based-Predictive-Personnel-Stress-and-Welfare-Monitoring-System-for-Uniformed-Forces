@@ -1,0 +1,10 @@
+{
+  "model_type": "LinearRegression",
+  "r2_score": 0.7205,
+  "rmse": 1.1192,
+  "mae": 0.8941,
+  "training_date": "2026-08-23",
+  "feature_count": 71,
+  "target": "stress_score",
+  "notes": "Trained on Kaggle 'Mental Health & Burnout in Tech Workers 2026' synthetic dataset as a proxy for SIH26186 pending real MHA dataset release"
+}

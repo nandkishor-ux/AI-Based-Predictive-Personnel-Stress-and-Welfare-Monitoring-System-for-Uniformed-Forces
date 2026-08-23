@@ -1,0 +1,12 @@
+flask
+requests
+pandas
+numpy
+scikit-learn
+xgboost
+streamlit
+matplotlib
+seaborn
+joblib
+python-dotenv
+kaggle
