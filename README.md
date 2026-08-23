@@ -5,7 +5,7 @@
 Organization: Ministry of Home Affairs
 
 🔗 **Live App:** [j4xmragtmc8dz82ymz4xmf.streamlit.app](https://j4xmragtmc8dz82ymz4xmf.streamlit.app/)
-📦 **Repo:** [AI-Based-Predictive-Personnel-Stress-and-Welfare-Monitoring-System-for-Uniformed-Forces](https://github.com/nandkishor-ux/AI-Based-Predictive-Personnel-Stress-and-Welfare-Monitoring-System-for-Uniformed-Forces)
+📦 **Repo:** [AI-Based-Predictive-Personnel-Stress-and-Welfare-Monitoring-System](https://github.com/nandkishor-ux/AI-Based-Predictive-Personnel-Stress-and-Welfare-Monitoring-System)
 
 ---
 
